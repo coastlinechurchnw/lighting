@@ -1065,41 +1065,11 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Default" FadeOut="Default" Duration="PerStep"/>
-   <Step Number="0" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 0: LIGHTS UP">895</Step>
-   <Step Number="1" FadeIn="0" Hold="27000" FadeOut="0" Note="PRE-SERVICE 1: COUNTDOWN">896</Step>
-   <Step Number="2" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 2 [AUTO]">897</Step>
-   <Step Number="3" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 3: LIGHTS DOWN">899</Step>
-   <Step Number="4" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    HAVE IT ALL in + v1">346</Step>
-   <Step Number="5" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;You can have it all Lord&quot;">347</Step>
-   <Step Number="6" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Inst [open bar shutter]">348</Step>
-   <Step Number="7" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;There is no greater call&quot;">349</Step>
-   <Step Number="8" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Inst">350</Step>
-   <Step Number="9" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;You can have it all Lord&quot;">351</Step>
-   <Step Number="10" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Inst [open bar shutter]">348</Step>
-   <Step Number="11" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;There is no greater call&quot;">349</Step>
-   <Step Number="12" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Inst">350</Step>
-   <Step Number="13" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;You can have it all Lord&quot;">351</Step>
-   <Step Number="14" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    HAVE IT ALL out">352</Step>
-   <Step Number="15" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;And I just want to move your heart&quot;">276</Step>
-   <Step Number="16" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;And I just want to move your heart&quot;">277</Step>
-   <Step Number="17" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;Is it a fragrance?&quot;">278</Step>
-   <Step Number="18" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;Is it a fragrance?&quot; #2">279</Step>
-   <Step Number="19" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;And I just want to move your heart&quot;">280</Step>
-   <Step Number="20" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    MOVE YOUR HEART out">281</Step>
-   <Step Number="21" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    LIVING SACRIFICE in">496</Step>
-   <Step Number="22" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I will be a living sacrifice&quot;">497</Step>
-   <Step Number="23" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I will be a living sacrifice&quot;">500</Step>
-   <Step Number="24" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Down">498</Step>
-   <Step Number="25" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I'll give You all&quot;">499</Step>
-   <Step Number="26" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I will be a living sacrifice&quot;">501</Step>
-   <Step Number="27" FadeIn="0" Hold="4294967294" FadeOut="0" Note="Down">519</Step>
-   <Step Number="28" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I'll give You all&quot; #3">502</Step>
-   <Step Number="29" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;I will be a living sacrifice&quot;">503</Step>
-   <Step Number="30" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    LIVING SACRIFICE out">525</Step>
-   <Step Number="31" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    FRESH WIND in">159</Step>
-   <Step Number="32" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;Pour your spirit out&quot;">164</Step>
-   <Step Number="33" FadeIn="0" Hold="4294967294" FadeOut="0" Note="&quot;We need a fresh wind&quot;">162</Step>
-   <Step Number="34" FadeIn="0" Hold="4294967294" FadeOut="0" Note="    FRESH WIND out">165</Step>
+   <Step Number="0" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE -1: PRAYER">1061</Step>
+   <Step Number="1" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 0: LIGHTS UP">895</Step>
+   <Step Number="2" FadeIn="0" Hold="27000" FadeOut="0" Note="PRE-SERVICE 1: COUNTDOWN">896</Step>
+   <Step Number="3" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 2 [AUTO]">897</Step>
+   <Step Number="4" FadeIn="0" Hold="4294967294" FadeOut="0" Note="PRE-SERVICE 3: LIGHTS DOWN">899</Step>
   </Function>
   <Function ID="52" Type="Scene" Name="Song In" Path=".Templates">
    <Speed FadeIn="8000" FadeOut="5000" Duration="0"/>
@@ -15449,6 +15419,18 @@
    <FixtureVal ID="7">0,25,1,255,2,160,3,128,4,255,5,255,6,0</FixtureVal>
    <FixtureVal ID="15">0,192,1,96,2,128,3,255,4,255,5,0,6,192,7,96,8,128,9,255,10,255,11,0,12,192,13,96,14,128,15,255,16,255,17,0,22,38</FixtureVal>
    <FixtureVal ID="18">0,192,1,96,2,128,3,255,4,255,5,0,6,192,7,96,8,128,9,255,10,255,11,0,12,192,13,96,14,128,15,255,16,255,17,0,22,38</FixtureVal>
+  </Function>
+  <Function ID="1061" Type="Scene" Name="Prayer (14s)" Path=".Service Items">
+   <Speed FadeIn="14000" FadeOut="14000" Duration="0"/>
+   <ChannelGroupsVal>8,24,0,36,1,0,2,255,3,0,4,0,5,255,15,32,16,64,17,0,18,0,19,128,20,64,21,0,22,48,23,0,24,0,25,16,26,0,27,0,28,255</ChannelGroupsVal>
+   <FixtureVal ID="4">0,24,1,0,2,36,3,255,4,0,5,0,6,255</FixtureVal>
+   <FixtureVal ID="5">0,24,1,64,2,0,3,255,4,0,5,0,6,255</FixtureVal>
+   <FixtureVal ID="6">0,24,1,64,2,0,3,255,4,0,5,0,6,255</FixtureVal>
+   <FixtureVal ID="7">0,24,1,0,2,36,3,255,4,0,5,0,6,255</FixtureVal>
+   <FixtureVal ID="16">0,32,1,64,2,0,3,0,4,128,5,64,6,0</FixtureVal>
+   <FixtureVal ID="17">0,32,1,64,2,0,3,0,4,128,5,64,6,0</FixtureVal>
+   <FixtureVal ID="15">0,0,1,0,2,16,3,0,4,0,5,255,6,0,7,0,8,16,9,0,10,0,11,255,12,0,13,0,14,16,15,0,16,0,17,255,22,48</FixtureVal>
+   <FixtureVal ID="18">0,0,1,0,2,16,3,0,4,0,5,255,6,0,7,0,8,16,9,0,10,0,11,255,12,0,13,0,14,16,15,0,16,0,17,255,22,48</FixtureVal>
   </Function>
   <Monitor DisplayMode="0" ShowLabels="0">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
