@@ -15,7 +15,7 @@
    </Universe>
    <Universe Name="MIDI" ID="1">
     <Input Plugin="MIDI" UID="" Line="0" Profile="Coastline ProPresenter">
-     <PluginParameters mode="Note Velocity"/>
+     <PluginParameters MIDISendNoteOff="true" mode="Note Velocity"/>
     </Input>
    </Universe>
    <Universe Name="Universe 3" ID="2"/>
@@ -13652,19 +13652,19 @@
    <FixtureVal ID="13">0,56,1,29,2,0,3,56,4,29,5,0,6,56,7,29,8,0,12,82</FixtureVal>
   </Function>
   <Function ID="918" Type="RGBMatrix" Name="Red Plasma">
-   <Speed FadeIn="1000" FadeOut="1000" Duration="1000"/>
+   <Speed FadeIn="500" FadeOut="1000" Duration="500"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Plasma</Algorithm>
    <Color Index="0">4294901760</Color>
-   <Color Index="1">4294905101</Color>
-   <Color Index="2">4292018184</Color>
-   <Color Index="3">4289069056</Color>
-   <Color Index="4">4294915328</Color>
+   <Color Index="1">4294907928</Color>
+   <Color Index="2">4292018192</Color>
+   <Color Index="3">4288675840</Color>
+   <Color Index="4">4294905856</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="presetSize" Value="5"/>
-   <Property Name="ramp" Value="20"/>
+   <Property Name="presetSize" Value="6"/>
+   <Property Name="ramp" Value="10"/>
    <Property Name="stepsize" Value="20"/>
   </Function>
   <Function ID="919" Type="Scene" Name="Red Plasma Background" Path=".Color Palette">
@@ -15467,7 +15467,7 @@
     </Appearance>
     <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None" Monitor="true">Level</SliderMode>
     <Reset/>
-    <Level LowLimit="0" HighLimit="255" Value="255">
+    <Level LowLimit="0" HighLimit="255" Value="0">
      <Channel Fixture="0">0</Channel>
      <Channel Fixture="3">0</Channel>
     </Level>
@@ -15542,7 +15542,7 @@
     </Appearance>
     <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None" Monitor="true">Level</SliderMode>
     <Reset/>
-    <Level LowLimit="0" HighLimit="255" Value="255">
+    <Level LowLimit="0" HighLimit="255" Value="0">
      <Channel Fixture="2">0</Channel>
     </Level>
     <Playback>
@@ -15629,7 +15629,7 @@
     </Appearance>
     <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None" Monitor="true">Level</SliderMode>
     <Reset/>
-    <Level LowLimit="0" HighLimit="255" Value="255">
+    <Level LowLimit="0" HighLimit="255" Value="0">
      <Channel Fixture="1">0</Channel>
     </Level>
     <Playback>
@@ -16086,6 +16086,7 @@
     <Preset ID="20">
      <Name>25s</Name>
      <Value>25000</Value>
+     <Input Universe="1" Channel="137" UpperValue="0"/>
     </Preset>
     <Preset ID="21">
      <Name>45s</Name>
